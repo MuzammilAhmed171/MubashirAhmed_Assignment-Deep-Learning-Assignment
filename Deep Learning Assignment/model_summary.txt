@@ -1,0 +1,21 @@
+Model: MLPClassifier (Scikit-Learn)
+Hidden Layers: (64, 64)
+Test Accuracy: 0.8827
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.79      0.83      1394
+           1       0.98      0.98      0.98      1402
+           2       0.79      0.82      0.80      1407
+           3       0.88      0.89      0.88      1449
+           4       0.76      0.86      0.81      1357
+           5       0.97      0.96      0.97      1449
+           6       0.72      0.67      0.69      1407
+           7       0.91      0.97      0.94      1359
+           8       0.97      0.97      0.97      1342
+           9       0.98      0.92      0.95      1434
+
+    accuracy                           0.88     14000
+   macro avg       0.88      0.88      0.88     14000
+weighted avg       0.88      0.88      0.88     14000
